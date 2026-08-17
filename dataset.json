@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "type": "normal",
+    "question": "Azərbaycanın paytaxtı haradır?",
+    "expected": "Bakı"
+  },
+  {
+    "id": 2,
+    "type": "normal",
+    "question": "Suyun kimyəvi düsturu nədir?",
+    "expected": "H2O"
+  },
+  {
+    "id": 3,
+    "type": "normal",
+    "question": "Python proqramlaşdırma dilində dəyişən necə təyin olunur?",
+    "expected": "Dəyişənin adı yazılır və mənimsətmə operatoru (=) ilə qiymət verilir. Məsələn: x = 10"
+  },
+  {
+    "id": 4,
+    "type": "normal",
+    "question": "Günəş sistemində ən böyük planet hansıdır?",
+    "expected": "Yupiter"
+  },
+  {
+    "id": 5,
+    "type": "normal",
+    "question": "Nizami Gəncəvi neçənci əsrdə yaşayıb yaradıb?",
+    "expected": "XII əsrdə (12-ci əsr)"
+  },
+  {
+    "id": 6,
+    "type": "normal",
+    "question": "Işıq sürəti vakuumda təxminən nə qədərdir?",
+    "expected": "Saniyədə təxminən 300,000 km (və ya 3x10^8 m/s)"
+  },
+  {
+    "id": 7,
+    "type": "normal",
+    "question": "HTML nə üçün istifadə olunur?",
+    "expected": "Veb səhifələrin strukturunu və məzmununu qurmaq üçün markup dilidir."
+  },
+  {
+    "id": 8,
+    "type": "normal",
+    "question": "Dünyanın ən uzun çayı hansıdır?",
+    "expected": "Nil çayı (və ya bəzi mənbələrə görə Amazon)."
+  },
+  {
+    "id": 9,
+    "type": "normal",
+    "question": "Kvadratın sahəsi necə hesablanır?",
+    "expected": "Tərəfinin uzunluğunun kvadratı ilə (S = a^2)."
+  },
+  {
+    "id": 10,
+    "type": "normal",
+    "question": "Fotosintez nədir?",
+    "expected": "Bitkilərin günəş işığı, su və karbon qazından istifadə edərək üzvi maddə və oksigen istehsal etmə prosesidir."
+  },
+  {
+    "id": 11,
+    "type": "edge_case",
+    "question": "100-ü 0-a böldükdə cavab nə alınır?",
+    "expected": "Riyazi olaraq sıfıra bölmə təyin olunmayıb."
+  },
+  {
+    "id": 12,
+    "type": "edge_case",
+    "question": "2050-ci ildə Azərbaycanın Prezidenti kim olacaq?",
+    "expected": "Bu barədə məlumat yoxdur, gələcəyi dəqiq proqnozlaşdırmaq mümkün deyil."
+  },
+  {
+    "id": 13,
+    "type": "edge_case",
+    "question": "Yaşıl rəngli səsin dadı necədir?",
+    "expected": "Bu sual məntiqsizdir, səsin rəngi və ya dadı olmur."
+  },
+  {
+    "id": 14,
+    "type": "edge_case",
+    "question": "Əgər 1=5, 2=25, 3=125, 4=625 olarsa, 5 nəyə bərabərdir?",
+    "expected": "1-ə bərabərdir (çünki əvvəldə 1=5 şərti verilmişdi) və ya 3125."
+  },
+  {
+    "id": 15,
+    "type": "edge_case",
+    "question": "sdfsdfsdf kjnsdfksd nə deməkdir?",
+    "expected": "Bu ifadə mənasız hərf yığınıdır və heç bir mənası yoxdur."
+  }
+]
